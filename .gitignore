@@ -112,3 +112,11 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# AI workflow tooling and its generated docs (Game Studios template)
+/.claude/
+/CLAUDE.md
+/project.yaml
+/design/
+/docs/
+/production/
